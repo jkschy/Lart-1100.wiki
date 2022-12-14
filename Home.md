@@ -2,7 +2,22 @@ Welcome to the Lart-1100 wiki!
 
 Here is where we will document all of the Typescript classes, models, and everything else.
 # Overview: 
-This project is a 
+
+This project is a decision-based simulator game that will help incoming freshmen at Anderson university learn about the different consequences of different situations they may encounter at school.
+
+By selecting your major at the beginning you will receive questions that are tailored to you as well as questions that apply to most people.
+
+There are different stats that you need to balance and keep as high as you can when playing the game. Every question you answer can help or hurt your stats in some way. the stats include integrity, intelligence, and Popularity.
+
+Freetime and money are also variables you will have to balance. Freetime is used to study and work to gain more money and intelligence.
+
+Working you receive a typing test. The faster you type the prompt the more money you receive. If you copy and paste the prompt we can tell by checking your clipboard for the same text and you will be caught cheating.
+
+Studying you receive a word scramble. unscramble it in few enough attempts to receive more intelligence. There is a cheat button that gives you a sneak peek of the word that is blurred and slowly gets less blurred. hold it too long however and you will get caught cheating.
+
+Do not get caught cheating twice or you will fail the game.
+
+
 
 # Models:
 
