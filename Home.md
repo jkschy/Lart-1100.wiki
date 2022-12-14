@@ -1,8 +1,49 @@
 Welcome to the Lart-1100 wiki!
 
-Here is where we will document all of the Typescript classes, models and everything else. 
+Here is where we will document all of the Typescript classes, models, and everything else.
+# Overview: 
+This project is a 
 
 # Models:
+## Questions
+Example of question
+{
+    "Random": {
+        "R1": {
+            "title": "Did you come to college with a girlfriend?",
+            "description": "",
+            "type": "twoChoice",
+            "options": [
+                {
+                    "name": "No",
+                    "effectedStat": ["intelligence", "integrity"],
+                    "effectAmount": ["+10", "-15"]
+                },
+                {
+                    "name": "Yes",
+                    "effectedStat": ["intelligence", "popularity"],
+                    "effectAmount": ["-10", "+15"]
+                }
+            ]
+        },
+
+"Random" is the style of question it is the type of question. There is also ComputerScience, Nursing, Business, and Education. Will load half random questions, and half specified major questions.
+
+"R1" needs to be a unique question name. The format used is the first letter of style and the number for the question
+
+"title": "The question you want to ask"
+
+"description":"A description to explain the question (if needed)"
+
+"type": "twoChoice" the number of answers available can vary you can use twoChoice, threeCoice, fourChoice.
+
+"options":[{the answers in the order you want them.}]
+
+"name: "name of answer" usually Yes No, but can be anything
+
+"effectStat":["statname"]. Use the stat you want to be effected in order. you can effect money, freetime, integrity, and popularity.
+
+"effectAmmount":["+-any number"] use + or minus and your desired amount to effect stats. must use in same order as "effectStat"
 
 ## Player
 > The main player object that holds information about current karma points and all stats
