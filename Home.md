@@ -6,26 +6,27 @@ This project is a
 
 # Models:
 
-##Questions
-<{
-    "Random": {
-        "R1": {
-            "title": "Did you come to college with a girlfriend?",
-            "description": "",
-            "type": "twoChoice",
-            "options": [
-                {
-                    "name": "No",
-                    "effectedStat": ["intelligence", "integrity"],
-                    "effectAmount": ["+10", "-15"]
-                },
-                {
-                    "name": "Yes",
-                    "effectedStat": ["intelligence", "popularity"],
-                    "effectAmount": ["-10", "+15"]
-                }
-            ]
-        },
+## Questions
+
+### {
+###     "Random": {
+###         "R1": {
+###             "title": "Did you come to college with a girlfriend?",
+###             "description": "",
+###             "type": "twoChoice",
+###             "options": [
+###                 {
+###                     "name": "No",
+###                     "effectedStat": ["intelligence", "integrity"],
+###                     "effectAmount": ["+10", "-15"]
+###                 },
+###                 {
+###                     "name": "Yes",
+###                     "effectedStat": ["intelligence", "popularity"],
+###                     "effectAmount": ["-10", "+15"]
+###                 }
+###             ]
+###         },
 
 "Random" is the style of question it is the type of question. There is also ComputerScience, Nursing, Business, and Education. Will load half random questions, and half specified major questions.
 
